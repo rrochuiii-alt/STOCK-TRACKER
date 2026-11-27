@@ -1,0 +1,16 @@
+{
+  "name": "STOCK TRACKER",
+  "short_name": "Stock Tracker",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
